@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "caTopOrQkvs=",
+  "dgSpecHash": "cgKML1VP9ek=",
   "success": true,
   "projectFilePath": "C:\\Users\\MOET-WB\\Documents\\byu\\cse325\\tutorial\\MyBlazorApp\\MyBlazorApp.csproj",
   "expectedPackageFiles": [
@@ -16,6 +16,7 @@
     "C:\\Users\\MOET-WB\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
     "C:\\Users\\MOET-WB\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
     "C:\\Users\\MOET-WB\\.nuget\\packages\\microsoft.jsinterop\\8.0.22\\microsoft.jsinterop.8.0.22.nupkg.sha512",
+    "C:\\Users\\MOET-WB\\.nuget\\packages\\my.firstclasslibrary\\0.1.0\\my.firstclasslibrary.0.1.0.nupkg.sha512",
     "C:\\Users\\MOET-WB\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
     "C:\\Users\\MOET-WB\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.21\\microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
     "C:\\Users\\MOET-WB\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.21\\microsoft.windowsdesktop.app.ref.8.0.21.nupkg.sha512",

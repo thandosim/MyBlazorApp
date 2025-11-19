@@ -196,6 +196,24 @@
           }
         }
       },
+      "My.FirstClassLibrary/0.1.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.22"
+        },
+        "compile": {
+          "lib/net8.0/FirstClassLibrary.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/FirstClassLibrary.dll": {}
+        },
+        "build": {
+          "buildTransitive/My.FirstClassLibrary.props": {}
+        },
+        "buildMultiTargeting": {
+          "buildMultiTargeting/My.FirstClassLibrary.props": {}
+        }
+      },
       "System.IO.Pipelines/8.0.0": {
         "type": "package",
         "compile": {
@@ -210,19 +228,6 @@
         },
         "build": {
           "buildTransitive/net6.0/_._": {}
-        }
-      },
-      "FirstClassLibrary/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Microsoft.AspNetCore.Components.Web": "8.0.22"
-        },
-        "compile": {
-          "bin/placeholder/FirstClassLibrary.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/FirstClassLibrary.dll": {}
         }
       }
     }
@@ -556,6 +561,25 @@
         "microsoft.jsinterop.nuspec"
       ]
     },
+    "My.FirstClassLibrary/0.1.0": {
+      "sha512": "+Lo5rgsxjdQXhyK3fUvDfK6OvFc/WZX5RPVcNUWum2k+K+gJvO7Rg0PC5wHt3qapTCT8dmxBneW5fEW7gdTyWQ==",
+      "type": "package",
+      "path": "my.firstclasslibrary/0.1.0",
+      "files": [
+        ".nupkg.metadata",
+        "build/Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+        "build/Microsoft.AspNetCore.StaticWebAssets.props",
+        "build/My.FirstClassLibrary.props",
+        "buildMultiTargeting/My.FirstClassLibrary.props",
+        "buildTransitive/My.FirstClassLibrary.props",
+        "lib/net8.0/FirstClassLibrary.dll",
+        "my.firstclasslibrary.0.1.0.nupkg.sha512",
+        "my.firstclasslibrary.nuspec",
+        "staticwebassets/My.FirstClassLibrary.68o3x227vk.bundle.scp.css",
+        "staticwebassets/background.png",
+        "staticwebassets/exampleJsInterop.js"
+      ]
+    },
     "System.IO.Pipelines/8.0.0": {
       "sha512": "FHNOatmUq0sqJOkTx+UF/9YK1f180cnW5FVqnQMvYUN0elp6wFzbtPSiqbo1/ru8ICp43JM1i7kKkk6GsNGHlA==",
       "type": "package",
@@ -584,16 +608,11 @@
         "system.io.pipelines.nuspec",
         "useSharedDesignerContext.txt"
       ]
-    },
-    "FirstClassLibrary/1.0.0": {
-      "type": "project",
-      "path": "../FirstClassLibrary/FirstClassLibrary.csproj",
-      "msbuildProject": "../FirstClassLibrary/FirstClassLibrary.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "FirstClassLibrary >= 1.0.0"
+      "My.FirstClassLibrary >= 0.1.0"
     ]
   },
   "packageFolders": {
@@ -620,11 +639,7 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {
-            "C:\\Users\\MOET-WB\\Documents\\byu\\cse325\\tutorial\\FirstClassLibrary\\FirstClassLibrary.csproj": {
-              "projectPath": "C:\\Users\\MOET-WB\\Documents\\byu\\cse325\\tutorial\\FirstClassLibrary\\FirstClassLibrary.csproj"
-            }
-          }
+          "projectReferences": {}
         }
       },
       "warningProperties": {
@@ -642,6 +657,12 @@
     "frameworks": {
       "net8.0": {
         "targetAlias": "net8.0",
+        "dependencies": {
+          "My.FirstClassLibrary": {
+            "target": "Package",
+            "version": "[0.1.0, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",

@@ -1,5 +1,3 @@
-C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\FirstClassLibrary.staticwebassets.runtime.json
-C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\FirstClassLibrary.staticwebassets.endpoints.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\appsettings.Development.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\appsettings.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\MyBlazorApp.staticwebassets.runtime.json
@@ -20,7 +18,6 @@ C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\Micr
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\Microsoft.JSInterop.dll
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\FirstClassLibrary.dll
-C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\bin\Debug\net8.0\FirstClassLibrary.pdb
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBlazorApp.csproj.AssemblyReference.cache
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\rpswa.dswa.cache.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBlazorApp.GeneratedMSBuildEditorConfig.editorconfig
@@ -28,7 +25,6 @@ C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBl
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBlazorApp.AssemblyInfo.cs
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBlazorApp.csproj.CoreCompileInputs.cache
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBlazorApp.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\MyBlazorApp.sourcelink.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\MOET-WB\Documents\byu\cse325\tutorial\MyBlazorApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
